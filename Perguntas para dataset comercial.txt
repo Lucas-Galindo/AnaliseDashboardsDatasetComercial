@@ -1,0 +1,76 @@
+# # Perguntas # #
+
+A ideia é dividir as perguntas para fazer um storytelling (que eu n sei como fazer)
+Vou organizar as perguntas para depois faze-la no BI
+
+A ideia era separar em Tópicos grandes e destrinchar pouco a pouco
+
+
+
+# --- Organização --- #
+
+*Introdução* - Feito
+Qual é o valor total de vendas? - introdução
+Quantas vendas foram realizadas no total? - introdução
+Qual é o ticket médio de venda? - introdução
+Qual estado possui o maior faturamento? - introdução
+Qual estado tem o melhor lucro ? - Introdução
+
+
+*Produto*
+Qual categoria de produto tem maior preço? - Produto
+Qual categoria vende mais em quantidade? - Produto
+Quais categorias têm alto faturamento, mas margem baixa de lucro? - Produtos
+
+Quais são os 7 produtos mais vendidos? - Produto
+Quais produtos vendem muito, mas têm baixa margem de lucro? - Produtos
+Como esta o comportamento de preços dos segmentos durante os períodos?
+
+Qual a distribuição de produtos pelos estados?
+
+
+
+*Vendas* - Feito
+Qual fabricante tem o maior volume de vendas? - Vendas
+Qual fabricante é mais lucrativo? - Vendas
+Qual é o valor médio de venda por segmento ? - Vendas
+Qual categoria gera mais lucro, não apenas mais vendas? - Vendas
+
+
+*Vendedores*
+Qual vendedor realizou mais vendas? - Vendedores
+Quais vendedores trazem alto lucro com baixa comissão? - Vendedores
+Quais vendedores têm maior faturamento, e quais têm maior lucro? - Vendedores
+
+*Financeiro*
+Qual é o lucro médio por venda? - Financeiro
+Qual é o lucro total (ValorVenda − Custo)? - Financeiro
+Qual foi o custo total?
+Qual a média de custo por segmento e estado?
+Como as vendas evoluem ao longo do tempo entre os diferentes segmentos? - Financeiro
+
+*Lojas*
+Qual a contagem de lojas?
+Qual loja apresenta o melhor desempenho financeiro? - Lojas
+Qual loja apresenta maior número de custos?
+Qual a média de vendas por loja (ver o outlier)
+
+*Visão de Mercado*
+Qual segmento é mais interessante estrategicamente: Doméstico ou Corporativo? - Mercado
+
+*A parte*
+Existe diferença significativa de ticket médio entre segmentos? - A parte
+Existe correlação entre percentual de comissão e lucro? - A parte
+Se eu tivesse que descontinuar uma categoria, qual causaria menor impacto financeiro? - A parte
+Quais produtos são campeões de lucro por unidade? - A parte
+Quais lojas vendem bem, mas têm custos proporcionalmente altos? - A parte
+Quais vendedores deveriam ser benchmark (alto lucro + alto volume)? - A parte
+Se a empresa quisesse aumentar o lucro em 10%, onde focar primeiro (produto, vendedor, categoria ou loja)? - A parte
+
+
+
+
+
+
+
+
